@@ -2,7 +2,7 @@
 ### Welcome to my GitHub profile
 
 ### Connect with me!
-- Email: tanvi.saini@duke.edu
+- Email: tanvi.saini.1304@gmail.com
 - LinkedIn: https://www.linkedin.com/in/tanvisaini0/
 - Website: https://bento.me/tanvisaini
 
